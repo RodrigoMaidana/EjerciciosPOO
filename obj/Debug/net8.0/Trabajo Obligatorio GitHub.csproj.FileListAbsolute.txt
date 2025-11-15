@@ -1,0 +1,14 @@
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\bin\Debug\net8.0\Trabajo Obligatorio GitHub.exe
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\bin\Debug\net8.0\Trabajo Obligatorio GitHub.deps.json
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\bin\Debug\net8.0\Trabajo Obligatorio GitHub.runtimeconfig.json
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\bin\Debug\net8.0\Trabajo Obligatorio GitHub.dll
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\bin\Debug\net8.0\Trabajo Obligatorio GitHub.pdb
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\obj\Debug\net8.0\Trabajo Obligatorio GitHub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\obj\Debug\net8.0\Trabajo Obligatorio GitHub.AssemblyInfoInputs.cache
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\obj\Debug\net8.0\Trabajo Obligatorio GitHub.AssemblyInfo.cs
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\obj\Debug\net8.0\Trabajo Obligatorio GitHub.csproj.CoreCompileInputs.cache
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\obj\Debug\net8.0\Trabajo Obligatorio GitHub.dll
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\obj\Debug\net8.0\refint\Trabajo Obligatorio GitHub.dll
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\obj\Debug\net8.0\Trabajo Obligatorio GitHub.pdb
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\obj\Debug\net8.0\Trabajo Obligatorio GitHub.genruntimeconfig.cache
+C:\Users\great\OneDrive\Escritorio\Trabajo Obligatorio GitHub\obj\Debug\net8.0\ref\Trabajo Obligatorio GitHub.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Trabajo Obligatorio GitHub/1.0.0": {
+        "runtime": {
+          "Trabajo Obligatorio GitHub.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Trabajo Obligatorio GitHub/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
